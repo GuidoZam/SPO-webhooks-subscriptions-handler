@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "webhook-subscripton-hanlder-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/webhookSubscriptonHanlder/WebhookSubscriptonHanlderWebPart.js",
+          "manifest": "./src/webparts/webhookSubscriptonHanlder/WebhookSubscriptonHanlderWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "WebhookSubscriptonHanlderWebPartStrings": "lib/webparts/webhookSubscriptonHanlder/loc/{locale}.js"
+  }
+}

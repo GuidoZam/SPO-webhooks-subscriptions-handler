@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "sp-subscription-handler-client-side-solution",
+    "id": "0082b828-9eca-44a4-93f3-758b670d98e0",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "sp-subscription-handler description"
+      },
+      "longDescription": {
+        "default": "sp-subscription-handler description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "sp-subscription-handler Feature",
+        "description": "The feature that activates elements of the sp-subscription-handler solution.",
+        "id": "77e568f7-1299-4fe5-bd97-b7111b6602cb",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/sp-subscription-handler.sppkg"
+  }
+}

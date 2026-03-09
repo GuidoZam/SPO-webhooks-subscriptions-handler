@@ -1,0 +1,94 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.webhookSubscriptonHanlder {
+  overflow: hidden;
+  padding: 2em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+  max-width: 1200px;
+  margin: 0 auto;
+  
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+}
+
+.welcome {
+  text-align: center;
+  margin-bottom: 2em;
+  padding-bottom: 1em;
+  border-bottom: 1px solid "[theme:neutralTertiaryAlt, default: #c8c6c4]";
+  
+  h2 {
+    color: "[theme:themePrimary, default: #0078d4]";
+    margin-bottom: 0.5em;
+  }
+}
+
+.welcomeImage {
+  width: 100%;
+  max-width: 420px;
+}
+
+.links {
+  a {
+    text-decoration: none;
+    color: "[theme:link, default:#03787c]";
+    color: var(--link);
+
+    &:hover {
+      text-decoration: underline;
+      color: "[theme:linkHovered, default: #014446]";
+      color: var(--linkHovered);
+    }
+  }
+}
+
+.subscriptionsList {
+  margin-top: 1em;
+  
+  .listHeader {
+    background-color: "[theme:neutralLighter, default: #f3f2f1]";
+    padding: 8px 12px;
+    border-bottom: 1px solid "[theme:neutralTertiaryAlt, default: #c8c6c4]";
+    font-weight: 600;
+  }
+}
+
+.actionButton {
+  min-width: 60px;
+  margin-right: 8px;
+}
+
+.errorMessage {
+  background-color: "#fef9f7";
+  border-left: 4px solid "#d13438";
+  padding: 12px;
+  margin: 16px 0;
+  
+  .errorIcon {
+    color: "#d13438";
+    margin-right: 8px;
+  }
+}
+
+.successMessage {
+  background-color: "#f3fdf8";
+  border-left: 4px solid "#107c10";
+  padding: 12px;
+  margin: 16px 0;
+  
+  .successIcon {
+    color: "#107c10";
+    margin-right: 8px;
+  }
+}
+
+.loadingContainer {
+  text-align: center;
+  padding: 40px 20px;
+  
+  .spinner {
+    margin-bottom: 16px;
+  }
+}
